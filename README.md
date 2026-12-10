@@ -19,7 +19,40 @@ I built a payer-style analytics pipeline on the CMS DE-SynPUF Medicare claims sa
 - **Prediction beats that baseline.** A logistic regression on 2008 features ranks 2009 high-cost members better than 2008 cost alone: ROC-AUC 80.96% vs. 78.63%. At a 5% review capacity it finds 545 vs. 442 high-cost members, a 23% gain.
 - **Some conditions cost far more than others after adjustment.** Controlling for the other ten conditions, age and ESRD, the largest adjusted extra annual costs per member are stroke/TIA (+$6,141), chronic kidney disease (+$5,742) and COPD (+$5,139). Diabetes, despite being very common, adds only +$661 once comorbidities are accounted for.
 
-![High-cost member analysis dashboard](assets/dashboard/high_cost_member_analysis_kpis.webp)
+## Dashboard
+
+I built the dashboard in Databricks AI/BI on top of the `member_year` table and the analysis queries in `sql/`.
+
+### High-cost member analysis
+Members, total cost, and the top 10% and top 5% cost share for each year, with the average chronic-condition count of high-cost members vs. everyone else.
+
+![High-cost member analysis KPIs](assets/dashboard/high_cost_member_analysis_kpis.webp)
+
+The 2008 cost distribution is heavily skewed. About three-quarters of members cost under $5K a year. High-cost members mostly have 5 or more chronic conditions, and average cost rises steeply with each added condition.
+
+![Members by annual cost band, condition burden by cohort, and average cost by condition count](assets/dashboard/cost_band_and_condition_burden.webp)
+
+### Chronic condition cost analysis
+Average cost and the share of members with an inpatient stay both climb as chronic conditions accumulate. Members with any single condition cost about 2–6× as much on average as members without it. Stroke/TIA paired with COPD, cancer or CKD is the most expensive combination.
+
+![Average cost and inpatient utilization by chronic-condition count](assets/dashboard/chronic_condition_cost_analysis.webp)
+
+![Individual condition costs with vs. without, and highest-cost condition combinations](assets/dashboard/condition_costs_and_combinations.webp)
+
+<details>
+<summary>Full-size views of each chart</summary>
+
+![Highest-cost chronic condition combinations](assets/dashboard/highest_cost_condition_pairs.webp)
+
+![Inpatient utilization by chronic-condition count](assets/dashboard/inpatient_utilization_by_condition_count.webp)
+
+![Average healthcare cost by chronic-condition count](assets/dashboard/avg_cost_by_condition_count.webp)
+
+![Average healthcare cost with vs. without each chronic condition](assets/dashboard/avg_cost_with_vs_without_condition.webp)
+
+</details>
+
+The dashboard also has a top-20 member table, which is left out here because the repository doesn't publish member-level detail.
 
 ## Business questions
 
