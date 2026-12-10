@@ -1,0 +1,45 @@
+year,condition_name,comparison_group,members,avg_total_cost
+2008,Alzheimers,With condition,22410,11955.92
+2008,Alzheimers,Without condition,93942,3403.83
+2008,CHF,With condition,33155,11661.99
+2008,CHF,Without condition,83197,2416.45
+2008,COPD,With condition,15743,15941.86
+2008,COPD,Without condition,100609,3346.84
+2008,Cancer,With condition,7415,14432.86
+2008,Cancer,Without condition,108937,4412.41
+2008,Chronic Kidney Disease,With condition,18686,16425.23
+2008,Chronic Kidney Disease,Without condition,97666,2874.83
+2008,Depression,With condition,24840,11120.06
+2008,Depression,Without condition,91512,3403.62
+2008,Diabetes,With condition,44060,9895.16
+2008,Diabetes,Without condition,72292,2098.63
+2008,Ischemic Heart Disease,With condition,48942,9511.04
+2008,Ischemic Heart Disease,Without condition,67410,1812.87
+2008,Osteoporosis,With condition,20177,9340.34
+2008,Osteoporosis,Without condition,96175,4151.13
+2008,Rheumatoid Arthritis / Osteoarthritis,With condition,17916,11167.11
+2008,Rheumatoid Arthritis / Osteoarthritis,Without condition,98436,3937.84
+2008,Stroke / TIA,With condition,5223,19289.47
+2008,Stroke / TIA,Without condition,111129,4381.81
+2009,Alzheimers,With condition,26404,10119.04
+2009,Alzheimers,Without condition,88134,4070.36
+2009,CHF,With condition,39438,10009.82
+2009,CHF,Without condition,75100,3077.94
+2009,COPD,With condition,17925,12771.06
+2009,COPD,Without condition,96613,4109.17
+2009,Cancer,With condition,9336,11080.4
+2009,Cancer,Without condition,105202,4966.39
+2009,Chronic Kidney Disease,With condition,23718,13166.6
+2009,Chronic Kidney Disease,Without condition,90820,3453.37
+2009,Depression,With condition,28085,9962.69
+2009,Depression,Without condition,86453,4003.55
+2009,Diabetes,With condition,47709,9516.98
+2009,Diabetes,Without condition,66829,2571.86
+2009,Ischemic Heart Disease,With condition,54601,8891.18
+2009,Ischemic Heart Disease,Without condition,59937,2343.35
+2009,Osteoporosis,With condition,21908,9001.19
+2009,Osteoporosis,Without condition,92630,4628.33
+2009,Rheumatoid Arthritis / Osteoarthritis,With condition,19994,9996.89
+2009,Rheumatoid Arthritis / Osteoarthritis,Without condition,94544,4506.29
+2009,Stroke / TIA,With condition,6030,13686.58
+2009,Stroke / TIA,Without condition,108508,5007.84
