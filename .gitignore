@@ -1,0 +1,12 @@
+.DS_Store
+*.ipynb_checkpoints/
+.env
+.env.*
+secrets/
+credentials*
+*.pem
+*.key
+*.csv.tmp
+data/raw/
+*.zip
+__pycache__/
